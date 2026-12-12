@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-electrical-safety-and-fuses",
+  "version": "1.0.0",
+  "description": "Electrical safety in Arabic: the current a device draws and the fuse it needs, the current a body takes at a given voltage, and the energy and cost of running an appliance",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["physics", "electricity", "fuse", "safety", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
